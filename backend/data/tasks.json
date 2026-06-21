@@ -1,0 +1,26 @@
+[
+  {
+    "id": "seed-1",
+    "title": "Design landing hero",
+    "description": "Polish gradient + DoneZo mark.",
+    "completed": true,
+    "priority": "medium",
+    "createdAt": "2026-06-18T09:00:00.000Z"
+  },
+  {
+    "id": "seed-2",
+    "title": "Wire up CRUD API",
+    "description": "Connect frontend service to Express backend.",
+    "completed": false,
+    "priority": "high",
+    "createdAt": "2026-06-19T10:30:00.000Z"
+  },
+  {
+    "id": "seed-3",
+    "title": "Write README + deploy",
+    "description": "Render for API, Vercel for web.",
+    "completed": false,
+    "priority": "low",
+    "createdAt": "2026-06-20T08:00:00.000Z"
+  }
+]
